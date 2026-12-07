@@ -79,7 +79,7 @@ dependencies = [
 
 [[package]]
 name = "graphml"
-version = "0.1.20"
+version = "0.1.22"
 dependencies = [
  "property-graph-model",
  "quick-xml",
@@ -113,9 +113,9 @@ checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 
 [[package]]
 name = "pin-project-lite"
-version = "0.2.18"
+version = "0.2.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c938015719552d665fd0553b90d96cd7ff58e83e4c061ca99e6bb78865a72752"
+checksum = "f120c8d5021b34abd2f2ffd7ee96687cbcd6c54a3e68d86b6169f4a5cd480ffe"
 
 [[package]]
 name = "proc-macro2"
@@ -128,9 +128,9 @@ dependencies = [
 
 [[package]]
 name = "property-graph-model"
-version = "0.1.11"
+version = "0.1.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "25f5af46c7bcbae30a72588dbdfdf424885264d146619474cd40325877910722"
+checksum = "22a07cf2077078cf75cfc31d56f1af25a455ebc3bd802be502b78126e2672833"
 dependencies = [
  "rhusky",
 ]
