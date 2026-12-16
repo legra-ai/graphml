@@ -163,9 +163,9 @@ dependencies = [
 
 [[package]]
 name = "property-graph-model"
-version = "0.1.14"
+version = "0.1.18"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6b6e3a5910266ed4f4ec7580dbdccf68cb729e8817463bf7779641e82a90e5c5"
+checksum = "40bde53cbf670d816b4a9d6100ed8af5563290981a96b361b1327bf200b97260"
 dependencies = [
  "rhusky",
 ]
@@ -197,9 +197,9 @@ checksum = "985ede7b27e96936c369ba18787c9178af0ef38d130792fc88e936242a7071c4"
 
 [[package]]
 name = "rhusky"
-version = "2.0.17"
+version = "2.0.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ee645a272d921aecc7795ac5522ceab65badc50b64da83f11f8cb3b2f5ab1fa8"
+checksum = "947a27b5865a255f2eda5b24f03acf9d8876280237104c572bd931db12e1bfa5"
 dependencies = [
  "async-fs-io",
  "tokio",
