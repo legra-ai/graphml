@@ -163,9 +163,9 @@ dependencies = [
 
 [[package]]
 name = "property-graph-model"
-version = "0.1.19"
+version = "0.1.20"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d9dabe9c2288828fe440b19458b47ed62313835927546eda0cdf7469c1d295eb"
+checksum = "ab4786ca0632fa6a9d8843113e8d4230242f5b69a5b68571740c01a85ea0856c"
 dependencies = [
  "rhusky",
 ]
