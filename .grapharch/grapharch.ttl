@@ -1,0 +1,5 @@
+@prefix artgov: <https://ekgf.org/ontology/artifact-governance#> .
+
+# Family "Property graphs", described in https://github.com/legra-ai/.github/blob/main/.grapharch/families.ttl
+<https://github.com/legra-ai/graphml> a artgov:Repository ;
+    artgov:inFamily <urn:uuid:025a090a-12c5-4cf4-a20a-a40c1b2b35a9> .
