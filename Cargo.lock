@@ -4,9 +4,9 @@ version = 4
 
 [[package]]
 name = "async-fs-io"
-version = "0.2.27"
+version = "0.2.29"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "04ae033ad15ee4b3d04ee9fa4fdd98dbfc70094c6db183407e3e61fe5bc18512"
+checksum = "083dfce37a8493249b7b57c1c7e3f17757f37cb1b9509e81ba40874de2a6746a"
 dependencies = [
  "fs2",
  "tempfile",
@@ -164,9 +164,9 @@ dependencies = [
 
 [[package]]
 name = "property-graph-model"
-version = "0.1.28"
+version = "0.1.29"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "01fb8413447a59b3f4e8869d1586b17b7b406c0c28ea9ebc9576e0f78fff93fb"
+checksum = "2d967d6465f6d6b8370fd03cf4b9683f8cd8f6b347f08b7e61b25a0dbb3bfc59"
 dependencies = [
  "rhusky",
 ]
